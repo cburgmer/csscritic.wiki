@@ -31,14 +31,14 @@ csscritic.BasicHTMLReporter()
 The following interface can be implemented for custom reporters:
 
 ```js
-reporter.reportComparisonStarting(startingComparison, callback)
+reporter.reportComparisonStarting(startingComparison)
 ```
 * Called when a test case is starting to be evaluated with `startingComparison` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`.
-* The `callback` needs to be called when the reporter is finished processing.
+* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
-reporter.reportComparison(comparison, callback)
+reporter.reportComparison(comparison)
 ```
 * Called when a test case has been evaluated with `comparison` being an object of key/value pairs with
     * **status** the result of the test (one out of `passed`, `failed`, `referenceMissing`, `error`),
@@ -48,11 +48,11 @@ reporter.reportComparison(comparison, callback)
     * **renderErrors** a list of error messages from rendering (if any),
     * **resizePageImage(width, height, callback)** a method to resize the rendered page (if exists),
     * **acceptPage()** a method to accept the rendered page as new reference (is exists).
-* The `callback` needs to be called when the reporter is finished processing.
+* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
-reporter.report(result, callback)
+reporter.report(result)
 ```
 * Called when the test suite has run with `result` containing key/value pairs with
     * **success** *true* if all test passed, *false* otherwise.
-* The `callback` needs to be called when the reporter is finished processing.
+* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
