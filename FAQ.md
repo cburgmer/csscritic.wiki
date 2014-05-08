@@ -23,7 +23,7 @@ Nope. The idea is that you are going to test units of your UI and with that the 
 
 ### Q: I have a monolithic website - are you going to support me?
 
-If you have a monolithic website I feel bad for you son, I have 99 modules but legacy code ain't one.
+If you have a monolithic website I feel bad for you son, I have 99 modules but legacy code ain't in one.
 Jokes aside, you should aim for modular code, even in your UI and that's where CSS Critic will shine. If you'd like to test a legacy system don't despair. Watch [issue 28](https://github.com/cburgmer/csscritic/issues/28) and let us know how we can help.
 
 ### Q: Isn't this all a bit much noise just for UI?
