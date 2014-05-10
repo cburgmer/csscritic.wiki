@@ -18,7 +18,7 @@ csscritic.addReporter(reporter)
 ```js
 csscritic.execute()
 ```
-* Executes all test cases.
+* Executes all test cases. Returns a promise that is fulfilled once all tests are done and reporters have finished.
 
 ```js
 csscritic.BasicHTMLReporter()
