@@ -47,7 +47,7 @@ reporter.reportComparison(comparison)
     * **referenceImage** the reference image (if exists),
     * **renderErrors** a list of error messages from rendering (if any),
     * **viewport** the width and height of the viewport the page is rendered with,
-    * **resizePageImage(width, height, callback)** a method to resize the rendered page (if exists),
+    * **resizePageImage(width, height)** a method to resize the rendered page, returns a promise (if exists),
     * **acceptPage()** a method to accept the rendered page as new reference (is exists).
 * If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
