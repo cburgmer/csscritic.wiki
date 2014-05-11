@@ -52,7 +52,7 @@ reporter.reportComparison(comparison)
 * If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
-reporter.report(result)
+reporter.reportTestSuite(result)
 ```
 * Called when the test suite has run with `result` containing key/value pairs with
     * **success** *true* if all test passed, *false* otherwise.
