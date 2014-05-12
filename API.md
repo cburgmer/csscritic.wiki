@@ -1,5 +1,4 @@
-## API
-The API of CSS Critic. Throughout the 0.x releases this API is subject to change (to allow us to move quickly). If you need stability, shout out loud enough.
+The API of CSS Critic. Throughout the 0.x releases this API is subject to change to allow us to move quickly. If you need stability in a certain area, shout out loud enough.
 
 ```js
 csscritic.add(testCase)
