@@ -22,20 +22,35 @@ csscritic.execute()
 * Executes all test cases. Returns a promise that is fulfilled once all tests are done and reporters have finished.
 
 ```js
+csscritic.NiceReporter()
+```
+* A reporter that reports test results in the browser (since 0.5.0)
+
+```js
 csscritic.BasicHTMLReporter()
 ```
-* A reporter that reports test results in the browser
-
+* The older of two reporters reporting test results in the browser
 
 ### Reporter API
 
 The following interface can be implemented for custom reporters:
 
 ```js
-reporter.reportComparisonStarting(startingComparison)
+reporter.reportComparisonStarting(configuredComparison)
 ```
-* Called when a test case is starting to be evaluated with `startingComparison` being an object of key/value pairs with
-    * **testCase** the test case as passed to `csscritic.add()`.
+* Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
+    * **testCase** the test case as passed to `csscritic.add()`,
+    * **referenceImage** the reference image (if exists; in upcoming version),
+    * **viewport** the width and height of the viewport the reference image was rendered with (if exists; in upcoming version).
+* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
+
+```js
+reporter.reportDeselectedComparison(configuredComparison)
+```
+* (in upcoming version) Called when a test case has been configured but deselected from the run with `configuredComparison ` being an object of key/value pairs with
+    * **testCase** the test case as passed to `csscritic.add()`,
+    * **referenceImage** the reference image (if exists),
+    * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
 * If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
