@@ -42,7 +42,6 @@ reporter.reportComparisonStarting(configuredComparison)
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists; in upcoming version),
     * **viewport** the width and height of the viewport the reference image was rendered with (if exists; in upcoming version).
-* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
 reporter.reportDeselectedComparison(configuredComparison)
@@ -51,7 +50,6 @@ reporter.reportDeselectedComparison(configuredComparison)
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists),
     * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
-* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
 reporter.reportComparison(comparison)
@@ -65,11 +63,11 @@ reporter.reportComparison(comparison)
     * **viewport** the width and height of the viewport the page is rendered with,
     * **resizePageImage(width, height)** a method to resize the rendered page, returns a promise (if exists),
     * **acceptPage()** a method to accept the rendered page as new reference (is exists).
-* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
 
 ```js
 reporter.reportTestSuite(result)
 ```
 * Called when the test suite has run with `result` containing key/value pairs with
     * **success** *true* if all test passed, *false* otherwise.
-* If the reporter needs to perform asynchronous work it should return a promise and fulfill once done.
+
+If any of the reporter's methods need to perform asynchronous work they should return a promise and fulfill once done.
