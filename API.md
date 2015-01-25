@@ -46,6 +46,11 @@ The following interface can be implemented for custom reporters:
 ```js
 reporter.reportComparisonStarting(configuredComparison)
 ```
+in upcoming version renamed to
+```js
+reporter.reportSelectedComparison(configuredComparison)
+```
+
 * Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists; in upcoming version),
