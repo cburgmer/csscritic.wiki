@@ -26,9 +26,10 @@ csscritic.execute()
 
 #### NiceReporter
 ```js
-csscritic.NiceReporter()
+csscritic.NiceReporter([containerElement])
 ```
 * A reporter that reports test results in the browser (since 0.5.0)
+    * **containerElement** optional DOM element where the report will be rendered (in upcoming version).
 
 #### BasicHTMLReporter
 ```js
