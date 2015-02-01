@@ -28,14 +28,9 @@ csscritic.execute()
 ```js
 csscritic.NiceReporter([containerElement])
 ```
-* A reporter that reports test results in the browser (since 0.5.0)
-    * **containerElement** optional DOM element where the report will be rendered (in upcoming version).
 
-#### BasicHTMLReporter
-```js
-csscritic.BasicHTMLReporter()
-```
-* The older of two reporters reporting test results in the browser
+* (since 0.5.0) A reporter that reports test results in the browser
+    * **containerElement** optional DOM element where the report will be rendered (since 0.6.0).
 
 ---
 
@@ -43,25 +38,22 @@ csscritic.BasicHTMLReporter()
 
 The following interface can be implemented for custom reporters:
 
-#### reportComparisonStarting()
-```js
-reporter.reportComparisonStarting(configuredComparison)
-```
-in upcoming version renamed to
+#### reportSelectedComparison()
 ```js
 reporter.reportSelectedComparison(configuredComparison)
 ```
 
-* Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
+* (since 0.6.0) Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`,
-    * **referenceImage** the reference image (if exists; in upcoming version),
-    * **viewport** the width and height of the viewport the reference image was rendered with (if exists; in upcoming version).
+    * **referenceImage** the reference image (if exists),
+    * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
 
 #### reportDeselectedComparison()
 ```js
 reporter.reportDeselectedComparison(configuredComparison)
 ```
-* (in upcoming version) Called when a test case has been configured but deselected from the run with `configuredComparison ` being an object of key/value pairs with
+
+* (since 0.6.0) Called when a test case has been configured but deselected from the run with `configuredComparison ` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists),
     * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
