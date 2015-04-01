@@ -9,8 +9,8 @@ csscritic.add(testCase)
     * **desc** a description of the test case,
     * **hover** a selector matching a single element on the page that should receive a *:hover* effect,
     * **active** a selector matching a single element on the page that should receive a *:active* effect,
-    * **width** the viewport width, default: `800` (since 0.4.0),
-    * **height** the viewport height, default: `100` (since 0.4.0).
+    * **width** the viewport width, default: `800`,
+    * **height** the viewport height, default: `100`.
 * Optionally the url can be passed in directly if no other options are needed.
 
 #### component()
@@ -36,8 +36,8 @@ csscritic.execute()
 csscritic.NiceReporter([containerElement])
 ```
 
-* (since 0.5.0) A reporter that reports test results in the browser
-    * **containerElement** optional DOM element where the report will be rendered (since 0.6.0).
+* A reporter that reports test results in the browser
+    * **containerElement** optional DOM element where the report will be rendered.
 
 ---
 
@@ -50,7 +50,7 @@ The following interface can be implemented for custom reporters:
 reporter.reportSelectedComparison(configuredComparison)
 ```
 
-* (since 0.6.0) Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
+* Called when a test case is starting to be evaluated with `configuredComparison ` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists),
     * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
@@ -60,7 +60,7 @@ reporter.reportSelectedComparison(configuredComparison)
 reporter.reportDeselectedComparison(configuredComparison)
 ```
 
-* (since 0.6.0) Called when a test case has been configured but deselected from the run with `configuredComparison ` being an object of key/value pairs with
+* Called when a test case has been configured but deselected from the run with `configuredComparison ` being an object of key/value pairs with
     * **testCase** the test case as passed to `csscritic.add()`,
     * **referenceImage** the reference image (if exists),
     * **viewport** the width and height of the viewport the reference image was rendered with (if exists).
