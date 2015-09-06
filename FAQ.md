@@ -13,6 +13,10 @@ In an environment where quality is paramount we need tooling for web development
 
 The page you provide is rendered once for the screenshot to be checked and signed off by you. Future runs will safeguard this one rendering. Any change will be reported back to you. It is then up to you to decide where to go from there.
 
+### Q: I actually just have PNGs!?
+
+You can actually feed in either HTML pages, or images. If you have a more complex setup, it might be easier for you to generated PNGs instead, and diff those. This lets you for example diff PDFs that way.
+
 ### Q: Is a change in a pixel detectable by CSS Critic?
 
 It certainly is. Even a slight change in color of one pixel - not enough for humans to pick up - will trigger CSS Critic to fail your test. Each screenshot is compared pixel by pixel. The reasoning is simple: Take a simple underlined text of 100px. This thin line makes up less than 1% of a 800x600 screenshot - and still we want this change (an addition or removal) to turn up in our test.
