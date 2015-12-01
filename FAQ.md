@@ -42,6 +42,12 @@ Quickly compare the old and the new rendering, supported by a difference image h
 
 The way CSS Critic integrates with your code it is easy to simulate such kind of behaviour and so far `:hover` and `:active` are already supported. Watch our for more features to come along.
 
+### Q: My page UI includes transitions that do not complete before the screenshot is taken.
+
+Most libraries that implement JS-based transitions have a way to turn them off for testing.
+
+For jQuery do `jQuery.fx.off = true`, for D3 try `d3.timer.flush()`.
+ 
 ### Q: Is it ready for my team's build pipeline?
 
 Yes and no. Sharing renderings is rather difficult as all browsers have slight rendering differences. What works quite well however is placing an instance of your test suite on a big screen that is triggered on every build. This will also directly show a screenshot of the breaking change. In the near future however we'd like to support your favourite build tools.
