@@ -42,7 +42,7 @@ Quickly compare the old and the new rendering, supported by a difference image h
 
 The way CSS Critic integrates with your code it is easy to simulate such kind of behaviour and so far `:hover` and `:active` are already supported. Watch our for more features to come along.
 
-### Q: My page UI includes transitions that do not complete before the screenshot is taken.
+### Q: My UI includes transitions that do not complete before the screenshot is taken.
 
 Most libraries that implement JS-based transitions have a way to turn them off for testing.
 
