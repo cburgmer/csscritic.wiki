@@ -8,7 +8,9 @@ csscritic.add(testCase)
     * **url** link to the test case HTML document,
     * **desc** a description of the test case,
     * **hover** a selector matching a single element on the page that should receive a *:hover* effect,
-    * **active** a selector matching a single element on the page that should receive a *:active* effect,
+    * **active** *same* but for an *:active* effect,
+    * **focus** *same* but for a *:focus* effect,
+    * **target** *same* but for a *:target* effect, 
     * **width** the viewport width, default: `800`,
     * **height** the viewport height, default: `100`.
 * Optionally the url can be passed in directly if no other options are needed.
