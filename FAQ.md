@@ -47,7 +47,7 @@ For jQuery do `jQuery.fx.off = true`, for D3 try `d3.timer.flush()`.
 
 Sharing renderings is rather difficult as all browsers have slight rendering differences and thus CSS Critic does not aim to support such a setup. What works quite well however is placing an instance of your test suite on a big screen that is triggered on every build. This will also directly show a screenshot of the breaking change.
 
-### Is there an actual example I can look at?
+### Q: Is there an actual example I can look at?
 
 [cburgmer/buildviz](https://github.com/cburgmer/buildviz) is using CSS Critic to test graphs rendered with D3 (see https://github.com/cburgmer/buildviz/tree/master/test).
 
