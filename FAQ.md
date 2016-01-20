@@ -41,7 +41,7 @@ The way CSS Critic integrates with your code it is easy to simulate such kind of
 
 Most libraries that implement JS-based transitions have a way to turn them off for testing.
 
-For jQuery do `jQuery.fx.off = true`, for D3 try `d3.timer.flush()`.
+For jQuery do `jQuery.fx.off = true`, for D3 try `d3.timer.flush()` (or see [d3's #1789](https://github.com/mbostock/d3/issues/1789)).
  
 ### Q: I'd like to use it in my team's build pipeline!
 
